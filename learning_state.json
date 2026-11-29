@@ -12,36 +12,36 @@
   ],
   "weights": [
     0.02259534875913142,
-    0.2752676997981064,
+    0.11963084919212201,
     0.11963084919212201,
     0.0519913527410764,
     0.11963084919212201,
     0.11963084919212201,
     0.11963084919212139,
     0.0519913527410764,
-    0.11963084919212201
+    0.2752676997981064
   ],
   "recent_perf": [
     0.1666666666666668,
-    0.6666666666666662,
+    0.5000000000000008,
     0.5000000000000008,
     0.3333333333333331,
     0.5000000000000008,
     0.5000000000000008,
     0.4999999999999997,
     0.3333333333333331,
-    0.5000000000000008
+    0.6666666666666662
   ],
   "cumulative_contribution": [
-    501733.16668075847,
-    1709909.0000310962,
-    1656443.8333613393,
-    945005.0000367708,
-    1720522.833364102,
-    1738818.6667053364,
-    1417507.5,
-    945005.0000367708,
-    1723920.0000273446
+    506094.5000145995,
+    1722993.0000310962,
+    1669527.8333613393,
+    953727.666704453,
+    1733606.833364102,
+    1751902.6667053364,
+    1430591.5,
+    953727.666704453,
+    1741365.3333627088
   ],
   "streak": [
     0.0,
@@ -54,2607 +54,2607 @@
     0.0,
     0.0
   ],
-  "total_rounds": 2835015,
+  "total_rounds": 2861183,
   "exploration_mode": false,
   "exploration_rate": 0.0,
   "history": [
     {
-      "round": 2834916,
+      "round": 2861084,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834917,
+      "round": 2861085,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834918,
+      "round": 2861086,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834919,
+      "round": 2861087,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834920,
+      "round": 2861088,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834921,
+      "round": 2861089,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834922,
+      "round": 2861090,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834923,
+      "round": 2861091,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834924,
+      "round": 2861092,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834925,
+      "round": 2861093,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834926,
+      "round": 2861094,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834927,
+      "round": 2861095,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834928,
+      "round": 2861096,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834929,
+      "round": 2861097,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834930,
+      "round": 2861098,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834931,
+      "round": 2861099,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834932,
+      "round": 2861100,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834933,
+      "round": 2861101,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834934,
+      "round": 2861102,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834935,
+      "round": 2861103,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834936,
+      "round": 2861104,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834937,
+      "round": 2861105,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834938,
+      "round": 2861106,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834939,
+      "round": 2861107,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834940,
+      "round": 2861108,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834941,
+      "round": 2861109,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834942,
+      "round": 2861110,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834943,
+      "round": 2861111,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834944,
+      "round": 2861112,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834945,
+      "round": 2861113,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834946,
+      "round": 2861114,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834947,
+      "round": 2861115,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834948,
+      "round": 2861116,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834949,
+      "round": 2861117,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834950,
+      "round": 2861118,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834951,
+      "round": 2861119,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834952,
+      "round": 2861120,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834953,
+      "round": 2861121,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834954,
+      "round": 2861122,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834955,
+      "round": 2861123,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834956,
+      "round": 2861124,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834957,
+      "round": 2861125,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834958,
+      "round": 2861126,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834959,
+      "round": 2861127,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834960,
+      "round": 2861128,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834961,
+      "round": 2861129,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834962,
+      "round": 2861130,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834963,
+      "round": 2861131,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834964,
+      "round": 2861132,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834965,
+      "round": 2861133,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834966,
+      "round": 2861134,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834967,
+      "round": 2861135,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834968,
+      "round": 2861136,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834969,
+      "round": 2861137,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834970,
+      "round": 2861138,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834971,
+      "round": 2861139,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834972,
+      "round": 2861140,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834973,
+      "round": 2861141,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834974,
+      "round": 2861142,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834975,
+      "round": 2861143,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834976,
+      "round": 2861144,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834977,
+      "round": 2861145,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834978,
+      "round": 2861146,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834979,
+      "round": 2861147,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834980,
+      "round": 2861148,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834981,
+      "round": 2861149,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834982,
+      "round": 2861150,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834983,
+      "round": 2861151,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834984,
+      "round": 2861152,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834985,
+      "round": 2861153,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834986,
+      "round": 2861154,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834987,
+      "round": 2861155,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834988,
+      "round": 2861156,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834989,
+      "round": 2861157,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834990,
+      "round": 2861158,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834991,
+      "round": 2861159,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834992,
+      "round": 2861160,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834993,
+      "round": 2861161,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834994,
+      "round": 2861162,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834995,
+      "round": 2861163,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834996,
+      "round": 2861164,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834997,
+      "round": 2861165,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834998,
+      "round": 2861166,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2834999,
+      "round": 2861167,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835000,
+      "round": 2861168,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835001,
+      "round": 2861169,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835002,
+      "round": 2861170,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835003,
+      "round": 2861171,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835004,
+      "round": 2861172,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835005,
+      "round": 2861173,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835006,
+      "round": 2861174,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835007,
+      "round": 2861175,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835008,
+      "round": 2861176,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835009,
+      "round": 2861177,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835010,
+      "round": 2861178,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835011,
+      "round": 2861179,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835012,
+      "round": 2861180,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835013,
+      "round": 2861181,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835014,
+      "round": 2861182,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
         0.11963084919212201,
+        0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     },
     {
-      "round": 2835015,
+      "round": 2861183,
       "hits": {
         "statistics": 1,
-        "geometry": 4,
+        "geometry": 3,
         "number_theory": 3,
         "modular": 2,
         "chaos": 3,
         "information": 3,
         "physical_noise": 3,
         "cooccurrence": 2,
-        "positional": 3
+        "positional": 4
       },
       "weights": [
         0.02259534875913142,
-        0.2752676997981064,
+        0.11963084919212201,
         0.11963084919212201,
         0.0519913527410764,
         0.11963084919212201,
         0.11963084919212201,
         0.11963084919212139,
         0.0519913527410764,
-        0.11963084919212201
+        0.2752676997981064
       ],
       "exploration": false
     }
