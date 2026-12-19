@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T22:59:42.540524",
+  "generated_at": "2026-12-19T09:47:32.717850",
   "total_generations": 20,
-  "best_formula": "gen15_new_7",
-  "best_score": 0.45398,
+  "best_formula": "gen18_new_9_phasealign",
+  "best_score": 0.452848,
   "history": [
     {
       "generation": 1,
@@ -35,80 +35,164 @@
     {
       "generation": 2,
       "population_size": 30,
-      "best_formula": "gen1_new_19_cascade",
-      "best_score": 0.447553,
+      "best_formula": "gen0_23_resonance",
+      "best_score": 0.444522,
       "top5": [
-        {
-          "name": "gen1_new_19_cascade",
-          "score": 0.447553
-        },
         {
           "name": "gen0_23_resonance",
           "score": 0.444522
         },
         {
-          "name": "gen1_new_6_phasealign",
-          "score": 0.44171
+          "name": "gen1_new_17_phasealign",
+          "score": 0.442812
         },
         {
-          "name": "gen1_new_7_phasealign",
-          "score": 0.438415
+          "name": "gen1_new_19_phasealign",
+          "score": 0.438003
         },
         {
-          "name": "gen1_new_29",
-          "score": 0.438018
+          "name": "gen1_new_22_cascade",
+          "score": 0.430334
+        },
+        {
+          "name": "gen1_new_23_cascade",
+          "score": 0.428916
         }
       ]
     },
     {
       "generation": 3,
       "population_size": 30,
-      "best_formula": "gen2_new_17_cascade",
-      "best_score": 0.451257,
+      "best_formula": "gen2_new_11_cascade",
+      "best_score": 0.449777,
       "top5": [
         {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
-        },
-        {
-          "name": "gen1_new_19_cascade",
-          "score": 0.447553
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
           "name": "gen0_23_resonance",
           "score": 0.444522
         },
         {
-          "name": "gen1_new_6_phasealign",
-          "score": 0.44171
+          "name": "gen1_new_17_phasealign",
+          "score": 0.442812
         },
         {
-          "name": "gen2_new_19_cascade",
-          "score": 0.439253
+          "name": "gen2_new_9",
+          "score": 0.440655
+        },
+        {
+          "name": "gen2_new_10_resonance",
+          "score": 0.439364
         }
       ]
     },
     {
       "generation": 4,
       "population_size": 30,
-      "best_formula": "gen2_new_17_cascade",
-      "best_score": 0.451257,
+      "best_formula": "gen2_new_11_cascade",
+      "best_score": 0.449777,
       "top5": [
         {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen3_new_21_phasealign",
-          "score": 0.450774
+          "name": "gen3_new_16_resonance",
+          "score": 0.444627
         },
         {
-          "name": "gen3_new_22_cascade",
-          "score": 0.447784
+          "name": "gen0_23_resonance",
+          "score": 0.444522
         },
         {
-          "name": "gen1_new_19_cascade",
-          "score": 0.447553
+          "name": "gen1_new_17_phasealign",
+          "score": 0.442812
+        },
+        {
+          "name": "gen2_new_9",
+          "score": 0.440655
+        }
+      ]
+    },
+    {
+      "generation": 5,
+      "population_size": 30,
+      "best_formula": "gen2_new_11_cascade",
+      "best_score": 0.449777,
+      "top5": [
+        {
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
+        },
+        {
+          "name": "gen3_new_16_resonance",
+          "score": 0.444627
+        },
+        {
+          "name": "gen0_23_resonance",
+          "score": 0.444522
+        },
+        {
+          "name": "gen1_new_17_phasealign",
+          "score": 0.442812
+        },
+        {
+          "name": "gen2_new_9",
+          "score": 0.440655
+        }
+      ]
+    },
+    {
+      "generation": 6,
+      "population_size": 30,
+      "best_formula": "gen2_new_11_cascade",
+      "best_score": 0.449777,
+      "top5": [
+        {
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
+        },
+        {
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
+        },
+        {
+          "name": "gen3_new_16_resonance",
+          "score": 0.444627
+        },
+        {
+          "name": "gen0_23_resonance",
+          "score": 0.444522
+        },
+        {
+          "name": "gen5_new_7_resonance",
+          "score": 0.444498
+        }
+      ]
+    },
+    {
+      "generation": 7,
+      "population_size": 30,
+      "best_formula": "gen2_new_11_cascade",
+      "best_score": 0.449777,
+      "top5": [
+        {
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
+        },
+        {
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
+        },
+        {
+          "name": "gen6_new_22_phasealign",
+          "score": 0.447805
+        },
+        {
+          "name": "gen3_new_16_resonance",
+          "score": 0.444627
         },
         {
           "name": "gen0_23_resonance",
@@ -117,450 +201,366 @@
       ]
     },
     {
-      "generation": 5,
-      "population_size": 30,
-      "best_formula": "gen4_new_22_resonance",
-      "best_score": 0.453575,
-      "top5": [
-        {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
-        },
-        {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
-        },
-        {
-          "name": "gen3_new_21_phasealign",
-          "score": 0.450774
-        },
-        {
-          "name": "gen4_new_28",
-          "score": 0.450419
-        },
-        {
-          "name": "gen3_new_22_cascade",
-          "score": 0.447784
-        }
-      ]
-    },
-    {
-      "generation": 6,
-      "population_size": 30,
-      "best_formula": "gen4_new_22_resonance",
-      "best_score": 0.453575,
-      "top5": [
-        {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
-        },
-        {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
-        },
-        {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
-        },
-        {
-          "name": "gen3_new_21_phasealign",
-          "score": 0.450774
-        },
-        {
-          "name": "gen4_new_28",
-          "score": 0.450419
-        }
-      ]
-    },
-    {
-      "generation": 7,
-      "population_size": 30,
-      "best_formula": "gen4_new_22_resonance",
-      "best_score": 0.453575,
-      "top5": [
-        {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
-        },
-        {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
-        },
-        {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
-        },
-        {
-          "name": "gen3_new_21_phasealign",
-          "score": 0.450774
-        },
-        {
-          "name": "gen4_new_28",
-          "score": 0.450419
-        }
-      ]
-    },
-    {
       "generation": 8,
       "population_size": 30,
-      "best_formula": "gen4_new_22_resonance",
-      "best_score": 0.453575,
+      "best_formula": "gen2_new_11_cascade",
+      "best_score": 0.449777,
       "top5": [
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         },
         {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
+          "name": "gen6_new_22_phasealign",
+          "score": 0.447805
         },
         {
-          "name": "gen3_new_21_phasealign",
-          "score": 0.450774
+          "name": "gen3_new_16_resonance",
+          "score": 0.444627
         },
         {
-          "name": "gen4_new_28",
-          "score": 0.450419
+          "name": "gen0_23_resonance",
+          "score": 0.444522
         }
       ]
     },
     {
       "generation": 9,
       "population_size": 30,
-      "best_formula": "gen4_new_22_resonance",
-      "best_score": 0.453575,
+      "best_formula": "gen8_new_8",
+      "best_score": 0.450194,
       "top5": [
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen8_new_8",
+          "score": 0.450194
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         },
         {
-          "name": "gen3_new_21_phasealign",
-          "score": 0.450774
+          "name": "gen6_new_22_phasealign",
+          "score": 0.447805
         },
         {
-          "name": "gen4_new_28",
-          "score": 0.450419
+          "name": "gen3_new_16_resonance",
+          "score": 0.444627
         }
       ]
     },
     {
       "generation": 10,
       "population_size": 30,
-      "best_formula": "gen4_new_22_resonance",
-      "best_score": 0.453575,
+      "best_formula": "gen8_new_8",
+      "best_score": 0.450194,
       "top5": [
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen8_new_8",
+          "score": 0.450194
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         },
         {
-          "name": "gen3_new_21_phasealign",
-          "score": 0.450774
+          "name": "gen6_new_22_phasealign",
+          "score": 0.447805
         },
         {
-          "name": "gen4_new_28",
-          "score": 0.450419
+          "name": "gen9_new_17_cascade",
+          "score": 0.44733
         }
       ]
     },
     {
       "generation": 11,
       "population_size": 30,
-      "best_formula": "gen4_new_22_resonance",
-      "best_score": 0.453575,
+      "best_formula": "gen8_new_8",
+      "best_score": 0.450194,
       "top5": [
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen8_new_8",
+          "score": 0.450194
         },
         {
-          "name": "gen10_new_8",
-          "score": 0.452744
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         },
         {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
+          "name": "gen6_new_22_phasealign",
+          "score": 0.447805
         },
         {
-          "name": "gen3_new_21_phasealign",
-          "score": 0.450774
+          "name": "gen9_new_17_cascade",
+          "score": 0.44733
         }
       ]
     },
     {
       "generation": 12,
       "population_size": 30,
-      "best_formula": "gen4_new_22_resonance",
-      "best_score": 0.453575,
+      "best_formula": "gen8_new_8",
+      "best_score": 0.450194,
       "top5": [
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen8_new_8",
+          "score": 0.450194
         },
         {
-          "name": "gen10_new_8",
-          "score": 0.452744
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         },
         {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
+          "name": "gen6_new_22_phasealign",
+          "score": 0.447805
         },
         {
-          "name": "gen3_new_21_phasealign",
-          "score": 0.450774
+          "name": "gen9_new_17_cascade",
+          "score": 0.44733
         }
       ]
     },
     {
       "generation": 13,
       "population_size": 30,
-      "best_formula": "gen4_new_22_resonance",
-      "best_score": 0.453575,
+      "best_formula": "gen8_new_8",
+      "best_score": 0.450194,
       "top5": [
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen8_new_8",
+          "score": 0.450194
         },
         {
-          "name": "gen10_new_8",
-          "score": 0.452744
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         },
         {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
+          "name": "gen6_new_22_phasealign",
+          "score": 0.447805
         },
         {
-          "name": "gen3_new_21_phasealign",
-          "score": 0.450774
+          "name": "gen9_new_17_cascade",
+          "score": 0.44733
         }
       ]
     },
     {
       "generation": 14,
       "population_size": 30,
-      "best_formula": "gen4_new_22_resonance",
-      "best_score": 0.453575,
+      "best_formula": "gen8_new_8",
+      "best_score": 0.450194,
       "top5": [
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen8_new_8",
+          "score": 0.450194
         },
         {
-          "name": "gen10_new_8",
-          "score": 0.452744
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         },
         {
-          "name": "gen13_new_29",
-          "score": 0.451811
+          "name": "gen13_new_24_resonance",
+          "score": 0.447982
         },
         {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
+          "name": "gen6_new_22_phasealign",
+          "score": 0.447805
         }
       ]
     },
     {
       "generation": 15,
       "population_size": 30,
-      "best_formula": "gen4_new_22_resonance",
-      "best_score": 0.453575,
+      "best_formula": "gen8_new_8",
+      "best_score": 0.450194,
       "top5": [
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen8_new_8",
+          "score": 0.450194
         },
         {
-          "name": "gen10_new_8",
-          "score": 0.452744
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         },
         {
-          "name": "gen13_new_29",
-          "score": 0.451811
+          "name": "gen13_new_24_resonance",
+          "score": 0.447982
         },
         {
-          "name": "gen2_new_17_cascade",
-          "score": 0.451257
+          "name": "gen6_new_22_phasealign",
+          "score": 0.447805
         }
       ]
     },
     {
       "generation": 16,
       "population_size": 30,
-      "best_formula": "gen15_new_7",
-      "best_score": 0.45398,
+      "best_formula": "gen8_new_8",
+      "best_score": 0.450194,
       "top5": [
         {
-          "name": "gen15_new_7",
-          "score": 0.45398
+          "name": "gen8_new_8",
+          "score": 0.450194
         },
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen10_new_8",
-          "score": 0.452744
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen13_new_24_resonance",
+          "score": 0.447982
         },
         {
-          "name": "gen13_new_29",
-          "score": 0.451811
+          "name": "gen6_new_22_phasealign",
+          "score": 0.447805
         }
       ]
     },
     {
       "generation": 17,
       "population_size": 30,
-      "best_formula": "gen15_new_7",
-      "best_score": 0.45398,
+      "best_formula": "gen8_new_8",
+      "best_score": 0.450194,
       "top5": [
         {
-          "name": "gen15_new_7",
-          "score": 0.45398
+          "name": "gen8_new_8",
+          "score": 0.450194
         },
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen10_new_8",
-          "score": 0.452744
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen13_new_24_resonance",
+          "score": 0.447982
         },
         {
-          "name": "gen13_new_29",
-          "score": 0.451811
+          "name": "gen6_new_22_phasealign",
+          "score": 0.447805
         }
       ]
     },
     {
       "generation": 18,
       "population_size": 30,
-      "best_formula": "gen15_new_7",
-      "best_score": 0.45398,
+      "best_formula": "gen8_new_8",
+      "best_score": 0.450194,
       "top5": [
         {
-          "name": "gen15_new_7",
-          "score": 0.45398
+          "name": "gen8_new_8",
+          "score": 0.450194
         },
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen10_new_8",
-          "score": 0.452744
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen17_new_12_resonance",
+          "score": 0.44885
         },
         {
-          "name": "gen13_new_29",
-          "score": 0.451811
+          "name": "gen13_new_24_resonance",
+          "score": 0.447982
         }
       ]
     },
     {
       "generation": 19,
       "population_size": 30,
-      "best_formula": "gen15_new_7",
-      "best_score": 0.45398,
+      "best_formula": "gen18_new_9_phasealign",
+      "best_score": 0.452848,
       "top5": [
         {
-          "name": "gen15_new_7",
-          "score": 0.45398
+          "name": "gen18_new_9_phasealign",
+          "score": 0.452848
         },
         {
-          "name": "gen18_new_10",
-          "score": 0.4536
+          "name": "gen18_new_26_resonance",
+          "score": 0.45202
         },
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen8_new_8",
+          "score": 0.450194
         },
         {
-          "name": "gen10_new_8",
-          "score": 0.452744
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         }
       ]
     },
     {
       "generation": 20,
       "population_size": 30,
-      "best_formula": "gen15_new_7",
-      "best_score": 0.45398,
+      "best_formula": "gen18_new_9_phasealign",
+      "best_score": 0.452848,
       "top5": [
         {
-          "name": "gen15_new_7",
-          "score": 0.45398
+          "name": "gen18_new_9_phasealign",
+          "score": 0.452848
         },
         {
-          "name": "gen18_new_10",
-          "score": 0.4536
+          "name": "gen18_new_26_resonance",
+          "score": 0.45202
         },
         {
-          "name": "gen4_new_22_resonance",
-          "score": 0.453575
+          "name": "gen8_new_8",
+          "score": 0.450194
         },
         {
-          "name": "gen10_new_8",
-          "score": 0.452744
+          "name": "gen2_new_11_cascade",
+          "score": 0.449777
         },
         {
-          "name": "gen5_new_27_resonance",
-          "score": 0.452165
+          "name": "gen5_new_15_resonance",
+          "score": 0.449366
         }
       ]
     }
